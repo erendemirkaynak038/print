@@ -87,7 +87,7 @@ class CartItem(BaseModel):
 
 class Order(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
-    user_id: str
+    user_id: Optional[str] = None  # Will be set by backend from authenticated user
     items: List[CartItem]
     total_amount: float
     currency: str
