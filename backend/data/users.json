@@ -8,7 +8,7 @@
     "address": "Berlin, Germany",
     "is_admin": true,
     "created_at": "2025-10-03T19:59:20.148739+00:00",
-    "token": "yNrWtA2N-BZyM_WD7dzsIugLGON--molZw4WI4g-atM"
+    "token": "fv-W7TfPwNTtqzPdHAfvsIxs2StiuyeFcb1rd-3zA24"
   },
   {
     "id": "a09e00e0-538a-40c2-b37b-8b1f23401b27",
@@ -20,5 +20,16 @@
     "is_admin": false,
     "created_at": "2025-10-03T20:01:26.986905+00:00",
     "token": "rBJHfw3VhLAsY0nI6uQREmQXMmQMJYMR0XAWwhXvOOo"
+  },
+  {
+    "id": "b98721b4-4afc-4c31-b77e-bf1d327aa4f8",
+    "email": "eren@printland24.com",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "full_name": "Eren Demirkaynak",
+    "phone": "05013045138",
+    "address": "Kayseri Melikgazi",
+    "is_admin": false,
+    "created_at": "2025-10-03T20:05:53.309482+00:00",
+    "token": "fzWBlqwE07Vmybm4wNX50yaF4wp4FvMAl-lyVW4pPp8"
   }
 ]
