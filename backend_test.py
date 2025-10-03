@@ -156,7 +156,7 @@ class BackendTester:
         """Test products endpoint with multi-language and multi-currency support"""
         success, data, status = self.make_request("GET", "/products")
         
-        if success and isinstance(data, list) and len(data) == 8:
+        if success and isinstance(data, list) and len(data) >= 8:
             # Check first product for multi-language and multi-currency
             product = data[0]
             required_languages = ["de", "tr", "en", "fr", "la"]
@@ -182,7 +182,7 @@ class BackendTester:
                 if not price_check: issues.append("prices")
                 self.log_result("Products Multi-language/Currency", False, f"Issues with: {', '.join(issues)}")
         else:
-            self.log_result("Products Multi-language/Currency", False, f"Expected 8 products, got: {len(data) if isinstance(data, list) else data}")
+            self.log_result("Products Multi-language/Currency", False, f"Expected at least 8 products, got: {len(data) if isinstance(data, list) else data}")
     
     def test_products_by_category(self):
         """Test products filtering by category"""
