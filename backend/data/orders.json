@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "f0ad01af-d956-4c5e-a525-add0daf9947d",
+    "user_id": "a09e00e0-538a-40c2-b37b-8b1f23401b27",
+    "items": [
+      {
+        "product_id": "f080e8d6-326c-4734-ac6f-18c76f744755",
+        "quantity": 2,
+        "currency": "EUR"
+      }
+    ],
+    "total_amount": 23.98,
+    "currency": "EUR",
+    "status": "pending",
+    "shipping_address": "Test Address, Munich, Germany",
+    "created_at": "2025-10-03T20:02:42.572493+00:00"
+  }
+]
