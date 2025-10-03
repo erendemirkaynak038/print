@@ -1,0 +1,50 @@
+[
+  {
+    "id": "0b48cbd2-4b93-4c26-b943-784160fbcc72",
+    "name": {
+      "de": "Bedruckte Tassen",
+      "tr": "Baskılı Bardaklar",
+      "en": "Printed Mugs",
+      "fr": "Tasses Imprimées",
+      "la": "Poculum Impressum"
+    },
+    "slug": "printed-mugs",
+    "image_url": "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a"
+  },
+  {
+    "id": "cbb55f32-8351-43e9-97ce-99bcfcdc705e",
+    "name": {
+      "de": "Bedruckte T-Shirts",
+      "tr": "Baskılı T-Shirtler",
+      "en": "Printed T-Shirts",
+      "fr": "T-Shirts Imprimés",
+      "la": "Tunica Impressa"
+    },
+    "slug": "printed-tshirts",
+    "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+  },
+  {
+    "id": "d0395403-ad21-409c-acb9-8cbfa8613150",
+    "name": {
+      "de": "Digitale Visitenkarten",
+      "tr": "Dijital Kartvizitler",
+      "en": "Digital Business Cards",
+      "fr": "Cartes de Visite Numériques",
+      "la": "Charta Negotialis Digitalis"
+    },
+    "slug": "digital-business-cards",
+    "image_url": "https://images.unsplash.com/photo-1589330694653-ded6df03f754"
+  },
+  {
+    "id": "f689c984-ae18-4880-be74-0c4495b97738",
+    "name": {
+      "de": "Verpackungsdrucke",
+      "tr": "Ambalaj Baskıları",
+      "en": "Packaging Prints",
+      "fr": "Impressions d'Emballage",
+      "la": "Impressio Involucri"
+    },
+    "slug": "packaging-prints",
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+  }
+]
