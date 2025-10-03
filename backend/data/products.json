@@ -288,5 +288,34 @@
     "in_stock": true,
     "stock_quantity": 50,
     "created_at": "2025-10-03T20:01:55.587469+00:00"
+  },
+  {
+    "id": "4b4bfaa0-75d7-46ac-b0a6-e9c4348965dc",
+    "name": {
+      "de": "Test Produkt",
+      "tr": "Test Ürünü",
+      "en": "Test Product",
+      "fr": "Produit Test",
+      "la": "Productum Test"
+    },
+    "description": {
+      "de": "Ein Test Produkt",
+      "tr": "Bir test ürünü",
+      "en": "A test product",
+      "fr": "Un produit test",
+      "la": "Productum test"
+    },
+    "category_id": "0b48cbd2-4b93-4c26-b943-784160fbcc72",
+    "price": {
+      "USD": 29.99,
+      "EUR": 26.99,
+      "TRY": 899.99
+    },
+    "image_urls": [
+      "https://example.com/test.jpg"
+    ],
+    "in_stock": true,
+    "stock_quantity": 50,
+    "created_at": "2025-10-03T20:02:25.719938+00:00"
   }
 ]
