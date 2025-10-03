@@ -123,6 +123,7 @@ class BackendTester:
         success, data, status = self.make_request("POST", "/auth/login", login_data)
         
         if success and isinstance(data, dict) and "token" in data:
+            self.user_token = data["token"]  # Set the user token
             user_info = data.get("user", {})
             if not user_info.get("is_admin", True):  # Should not be admin
                 self.log_result("User Login", True, "Regular user logged in successfully")
