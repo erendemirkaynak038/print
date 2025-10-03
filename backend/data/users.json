@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "5f97c0a8-bdae-48e6-a140-ec3e5d86b423",
+    "email": "admin@printland24.com",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "full_name": "Printland24 Admin",
+    "phone": "+49 123 456 789",
+    "address": "Berlin, Germany",
+    "is_admin": true,
+    "created_at": "2025-10-03T19:59:20.148739+00:00"
+  }
+]
